@@ -2,6 +2,14 @@
 
 lmphysics is a single-executable lmscript `_lmcode_` host for rigid-body physics (Project Chrono core) driven from lmscript.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmphysics
+depends_on: lmctl-ai/lmcode-cpp, lmctl-ai/lmdraw, lmctl-ai/lmplot
+dependents: lmctl-ai/lmgallery, lmctlhq/lmvideo
+```
+
 ## Start here
 
 - Read `durable-memory/index.md` first: it has a 60-second takeover, a document map and the build, test, CI and release notes.
